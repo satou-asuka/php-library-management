@@ -1,0 +1,245 @@
+/* 全体 */
+body {
+    font-family: "Yu Gothic", "Hiragino Sans", sans-serif;
+    background-color: #fff6f8;
+    margin: 0;
+    padding: 40px;
+    color: #000;
+}
+
+/* タイトル */
+h1 {
+    text-align: center;
+    color: #ff69b4;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    text-align: center;
+    color: #000;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+/* 本のカード */
+.book-card {
+    background: #ffffff;
+    border: 3px solid #ffd6e7;
+    border-radius: 20px;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px 30px;
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.3);
+    transition: all 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(255, 182, 193, 0.45);
+}
+
+.book-card p {
+    margin: 15px 0;
+    font-size: 18px;
+    color: #000;
+    line-height: 1.8;
+}
+
+/* ラベル */
+.label {
+    color: #000;
+    font-weight: bold;
+}
+
+/* 状態 */
+.available {
+    color: #008000;
+    font-weight: bold;
+}
+
+.borrowed {
+    color: #e91e63;
+    font-weight: bold;
+}
+
+/* ボタン共通 */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 12px;
+    background-color: #ff8fb8;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #ff69a6;
+    transform: scale(1.02);
+}
+
+/* 追加フォーム */
+.add-form {
+    background: #ffffff;
+    border: 3px solid #ffd6e7;
+    border-radius: 20px;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px 30px;
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.3);
+}
+
+.add-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #000;
+}
+
+.add-form input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ffc4da;
+    border-radius: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.add-form input[type="text"]:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 8px rgba(255, 105, 180, 0.3);
+}
+
+/* スマホ対応 */
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+
+    .book-card,
+    .add-form {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}
+
+/* 削除ボタン */
+.delete-button {
+    background-color: #ffffff;
+    color: #ff69b4;
+    border: 2px solid #ff69b4;
+}
+
+.delete-button:hover {
+    background-color: #ffe4ef;
+    color: #ff4f94;
+    border-color: #ff4f94;
+}
+
+.summary {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.summary p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000;
+    margin: 8px 0;
+}
+
+/* 絞り込みボタン */
+.filter-links {
+    max-width: 500px;
+    margin: 0 auto 35px;
+    display: flex;
+    gap: 12px;
+}
+
+.filter-links a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    background-color: #ffe4ef;
+    color: #ff69b4;
+    font-weight: bold;
+    padding: 12px 0;
+    border: 2px solid #ffb6d5;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+}
+
+.filter-links a:hover {
+    background-color: #ff69b4;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+}
+
+.filter-links a.active {
+    background-color: #ff69b4;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(255, 105, 180, 0.35);
+}
+
+/* ==========================
+   ホーム画面
+========================== */
+
+.home-page {
+    background: linear-gradient(180deg, #fff8fb 0%, #ffeef5 100%);
+}
+
+.home-container {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* タイトル */
+.home-container h1 {
+    color: #ff69b4;
+    font-size: 48px;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 8px rgba(255, 182, 193, 0.5);
+}
+
+/* ボタン */
+.home-button {
+    display: inline-block;
+
+    padding: 18px 50px;
+
+    background: #ff8fb8;
+    color: white;
+
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+
+    border: 3px solid #ff8fb8;
+    border-radius: 999px;
+
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.35);
+
+    transition: .25s;
+}
+
+.home-button:hover {
+    background: white;
+    color: #ff69b4;
+    transform: translateY(-3px);
+}
